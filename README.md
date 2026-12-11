@@ -10,7 +10,7 @@ Useful for clearing out images from large folder trees (exports, downloads, proj
 
 ## Download
 
-**[⬇ Download the latest delete_images.exe](https://github.com/USERNAME/REPO/releases/latest/download/delete_images.exe)**
+**[⬇ Download the latest delete_images.exe](https://github.com/Crusaderkr/Delete-Images-from-Folders/releases/tag/deleteImagesFromFlolder)**
 
 No installation and no Python needed. Just download and double-click.
 
@@ -18,10 +18,16 @@ No installation and no Python needed. Just download and double-click.
 
 ## How to use
 
-1. Run `delete_images.exe`.
+1. Run `delete_images.exe`.<br>
 2. Select the folder you want to clean.
-3. Confirm the prompt.
-4. A summary shows how many images were deleted, and how many failed.
+
+
+<img width="897" height="562" alt="image" src="https://github.com/user-attachments/assets/3374e332-d4e6-47c4-93f9-fc09b9fe9b36" />
+3. A summary shows how many images were deleted, and how many failed.<br>
+
+
+<img width="263" height="173" alt="image" src="https://github.com/user-attachments/assets/31c451fe-85fd-45d5-bd85-2d58a3421156" />
+
 
 ## What counts as an image
 
